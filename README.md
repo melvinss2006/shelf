@@ -1,17 +1,102 @@
-# shelf
+# Shelf – Offline Barcode-Based Inventory Management System
 
-A new Flutter project.
+Shelf is an offline Flutter application designed for supermarkets and retail stores to manage product inventories efficiently. The app allows users to scan product barcodes, capture multiple product images, organize products into sections, and store all data locally using SQLite without requiring an internet connection.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Barcode scanning using Mobile Scanner
+- Offline SQLite database
+- Add, edit, update, and delete products
+- Multiple product image support
+- Product thumbnail preview
+- Barcode generation (Code 128)
+- Product search
+- Section management
+- Dashboard with inventory statistics
+- Material Design UI
+- Works completely offline
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- SQLite (sqflite)
+- Provider
+- Mobile Scanner
+- Image Picker
+- Barcode Widget
+- UUID
+- Intl
+- Shared Preferences
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshots
+
+> Add screenshots of the application here.
+
+## Project Structure
+
+```
+lib/
+├── database/
+├── models/
+├── repositories/
+├── screens/
+├── services/
+├── widgets/
+└── main.dart
+```
+
+## Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/yourusername/shelf.git
+```
+
+2. Navigate to the project
+
+```bash
+cd shelf
+```
+
+3. Install dependencies
+
+```bash
+flutter pub get
+```
+
+4. Run the application
+
+```bash
+flutter run
+```
+
+## Requirements
+
+- Flutter SDK 3.x
+- Dart SDK
+- Android Studio or VS Code
+- Android device or emulator
+
+## Future Improvements
+
+- Cloud backup and restore
+- Export inventory to Excel/PDF
+- Product categories
+- Advanced search and filters
+- Low stock alerts
+- Barcode printing
+- User authentication
+- Inventory reports
+
+## Author
+
+**Melvin S S**
+
+LinkedIn:
+https://www.linkedin.com/in/melvin-s-s-914128339/
+
+## License
+
+This project is developed for learning and portfolio purposes.
